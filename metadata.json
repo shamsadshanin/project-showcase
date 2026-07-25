@@ -1,0 +1,6 @@
+{
+  "name": "SynexOS - Enterprise Industry OS",
+  "description": "Multi-industry operating system with modular marketplace, Gemini Copilot, automation engine, database manager, and full mobile support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
